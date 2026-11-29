@@ -1,0 +1,72 @@
+{
+  "date": "29-11-2026",
+  "generated": "2026-11-29T17:30:00Z",
+  "chains": {
+    "maxi": {
+      "rows": 6645,
+      "products": 6644,
+      "on_sale": 1276,
+      "covered": 45,
+      "missing": [
+        "limun"
+      ],
+      "ok": true,
+      "date": "29-11-2026"
+    },
+    "idea": {
+      "rows": 20719,
+      "products": 20719,
+      "on_sale": 6486,
+      "covered": 45,
+      "missing": [
+        "mleveno"
+      ],
+      "ok": true,
+      "date": "29-11-2026"
+    },
+    "lidl": {
+      "rows": 3164,
+      "products": 3162,
+      "on_sale": 65,
+      "covered": 45,
+      "missing": [
+        "leblebija"
+      ],
+      "ok": true,
+      "date": "29-11-2026"
+    },
+    "univer": {
+      "rows": 15776,
+      "zero_price": 365,
+      "products": 15411,
+      "on_sale": 2569,
+      "covered": 45,
+      "missing": [
+        "mleveno"
+      ],
+      "ok": true,
+      "date": "29-11-2026"
+    },
+    "gomex": {
+      "rows": 7059,
+      "products": 7059,
+      "on_sale": 150,
+      "covered": 45,
+      "missing": [
+        "leblebija"
+      ],
+      "ok": true,
+      "date": "29-11-2026"
+    },
+    "pijaca": {
+      "ok": true,
+      "date": "20-11-2026",
+      "year": 2026,
+      "release": 1310,
+      "products": 13,
+      "on_sale": 0,
+      "covered": 13,
+      "source": "https://publikacije.stat.gov.rs/G2026/HtmlE/G20261310.html"
+    }
+  }
+}
