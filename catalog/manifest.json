@@ -1,72 +1,70 @@
 {
-  "date": "04-12-2026",
-  "generated": "2026-12-04T05:47:29Z",
+  "date": "05-12-2026",
+  "generated": "2026-12-05T14:05:07Z",
   "chains": {
     "maxi": {
-      "rows": 6653,
-      "products": 6653,
-      "on_sale": 1278,
+      "rows": 6657,
+      "products": 6657,
+      "on_sale": 1281,
       "covered": 45,
       "missing": [
         "limun"
       ],
       "ok": true,
-      "date": "04-12-2026"
+      "date": "05-12-2026"
     },
     "idea": {
-      "rows": 20770,
-      "products": 20770,
-      "on_sale": 6387,
+      "rows": 20783,
+      "products": 20783,
+      "on_sale": 6373,
       "covered": 45,
       "missing": [
         "mleveno"
       ],
       "ok": true,
-      "date": "04-12-2026"
+      "date": "05-12-2026"
     },
     "lidl": {
-      "rows": 3174,
-      "products": 3172,
-      "on_sale": 81,
+      "rows": 3175,
+      "products": 3173,
+      "on_sale": 75,
       "covered": 45,
       "missing": [
         "leblebija"
       ],
       "ok": true,
-      "date": "04-12-2026"
+      "date": "05-12-2026"
     },
     "univer": {
-      "rows": 15425,
-      "zero_price": 8,
-      "products": 15417,
-      "on_sale": 2945,
-      "covered": 45,
-      "missing": [
-        "mleveno"
-      ],
+      "rows": 15443,
+      "zero_price": 70,
+      "products": 15373,
+      "on_sale": 3184,
+      "covered": 46,
+      "missing": [],
       "ok": true,
-      "date": "04-12-2026"
+      "date": "05-12-2026"
     },
     "gomex": {
-      "rows": 7048,
-      "products": 7048,
-      "on_sale": 254,
+      "rows": 7050,
+      "products": 7050,
+      "on_sale": 257,
       "covered": 45,
       "missing": [
         "leblebija"
       ],
       "ok": true,
-      "date": "04-12-2026"
+      "date": "05-12-2026"
     },
     "pijaca": {
       "ok": true,
-      "date": "20-11-2026",
+      "date": "04-12-2026",
       "year": 2026,
-      "release": 1310,
-      "products": 13,
+      "release": 1327,
+      "products": 12,
       "on_sale": 0,
-      "covered": 13,
-      "source": "https://publikacije.stat.gov.rs/G2026/HtmlE/G20261310.html"
+      "covered": 12,
+      "source": "https://publikacije.stat.gov.rs/G2026/HtmlE/G20261327.html"
     }
   }
 }
