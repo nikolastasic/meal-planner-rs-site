@@ -1,6 +1,6 @@
 {
   "date": "16-12-2026",
-  "generated": "2026-12-16T00:57:57Z",
+  "generated": "2026-12-16T15:52:04Z",
   "chains": {
     "maxi": {
       "rows": 6607,
@@ -14,9 +14,9 @@
       "date": "16-12-2026"
     },
     "idea": {
-      "rows": 20877,
-      "products": 20877,
-      "on_sale": 6530,
+      "rows": 20912,
+      "products": 20912,
+      "on_sale": 6543,
       "covered": 45,
       "missing": [
         "mleveno"
@@ -36,10 +36,10 @@
       "date": "16-12-2026"
     },
     "univer": {
-      "rows": 15488,
-      "zero_price": 136,
-      "products": 15352,
-      "on_sale": 1627,
+      "rows": 15489,
+      "zero_price": 174,
+      "products": 15315,
+      "on_sale": 3481,
       "covered": 46,
       "missing": [],
       "ok": true,
@@ -48,7 +48,7 @@
     "gomex": {
       "rows": 7031,
       "products": 7031,
-      "on_sale": 292,
+      "on_sale": 312,
       "covered": 45,
       "missing": [
         "leblebija"
