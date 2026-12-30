@@ -1,26 +1,26 @@
 {
-  "date": "29-12-2026",
-  "generated": "2026-12-29T13:22:38Z",
+  "date": "30-12-2026",
+  "generated": "2026-12-30T12:37:50Z",
   "chains": {
     "maxi": {
-      "rows": 6595,
-      "products": 6595,
-      "on_sale": 1360,
+      "rows": 6593,
+      "products": 6592,
+      "on_sale": 1366,
       "covered": 46,
       "missing": [],
       "ok": true,
-      "date": "29-12-2026"
+      "date": "30-12-2026"
     },
     "idea": {
-      "rows": 21048,
-      "products": 21048,
-      "on_sale": 7215,
+      "rows": 21055,
+      "products": 21055,
+      "on_sale": 7222,
       "covered": 45,
       "missing": [
         "mleveno"
       ],
       "ok": true,
-      "date": "29-12-2026"
+      "date": "30-12-2026"
     },
     "lidl": {
       "rows": 3253,
@@ -31,28 +31,28 @@
         "leblebija"
       ],
       "ok": true,
-      "date": "29-12-2026"
+      "date": "30-12-2026"
     },
     "univer": {
-      "rows": 15549,
-      "zero_price": 283,
+      "rows": 15554,
+      "zero_price": 288,
       "products": 15266,
       "on_sale": 3582,
       "covered": 46,
       "missing": [],
       "ok": true,
-      "date": "29-12-2026"
+      "date": "30-12-2026"
     },
     "gomex": {
       "rows": 7036,
       "products": 7036,
-      "on_sale": 351,
+      "on_sale": 349,
       "covered": 45,
       "missing": [
         "leblebija"
       ],
       "ok": true,
-      "date": "29-12-2026"
+      "date": "30-12-2026"
     },
     "pijaca": {
       "ok": true,
